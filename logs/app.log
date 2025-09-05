@@ -1,0 +1,8 @@
+[2025-09-04 07:54:17] ERROR: Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'itventoryuser'@'localhost' (using password: YES)
+[2025-09-04 07:57:33] ERROR: Login error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itventorydb.admins' doesn't exist
+[2025-09-04 07:57:39] ERROR: Login error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'itventorydb.admins' doesn't exist
+[2025-09-04 08:03:00] ERROR: Failed login attempt for username: sysad@som.iitb.ac.in from IP: 10.127.30.69
+[2025-09-04 08:03:07] ERROR: Failed login attempt for username: sysad@som.iitb.ac.in from IP: 10.127.30.69
+[2025-09-04 09:29:14] ERROR: Failed login attempt for username: r4id from IP: 10.127.1.21
+[2025-09-04 13:03:03] ERROR: Failed login attempt for username: sysad from IP: 10.127.1.21
+[2025-09-04 13:03:24] ERROR: Failed login attempt for username: sysad@som.iitb.ac.in from IP: 10.127.1.21
